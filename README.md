@@ -42,8 +42,8 @@ npx skills add full-stack-skills/go-skills --skill <skill-name>
 
 | Skill | Description |
 |-------|-------------|
-| `gin-gonic` | Provides comprehensive guidance for Gin-Gonic framework including routing, middleware, validation, and best practices... |
-| `gin` | Provides comprehensive guidance for Gin Go framework including routing, middleware, request handling, JSON binding, a... |
+| `go-gin-gonic` | Provides comprehensive guidance for Gin-Gonic framework including routing, middleware, validation, and best practices... |
+| `go-gin` | Provides comprehensive guidance for Gin Go framework including routing, middleware, request handling, JSON binding, a... |
 
 ## 🤖 Supported Agents
 

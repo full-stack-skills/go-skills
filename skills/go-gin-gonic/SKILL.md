@@ -1,5 +1,5 @@
 ---
-name: gin-gonic
+name: go-gin-gonic
 description: Provides comprehensive guidance for Gin-Gonic framework including routing, middleware, validation, and best practices. Use when the user asks about Gin-Gonic, needs to create Go web applications, or implement Gin patterns.
 license: Apache-2.0
 ---
@@ -7,12 +7,12 @@ license: Apache-2.0
 
 Use this skill whenever the user wants to:
 - 用 Gin（Gin-Gonic）编写 Go HTTP 服务、路由与中间件
-- 与 Gin 技能一致；Gin-Gonic 为同一框架的别名/引用
+- Gin-Gonic 是同一框架的别名，通用开发请使用 `go-gin`（`npx skills add full-stack-skills/go-skills --skill go-gin`）。
 
 ## How to use this skill
 
-1. **核心**：与 `gin` 技能相同；gin.Default()、路由、c.JSON、Bind、中间件。
-2. **参考**：https://gin-gonic.com/ ；与 gin 技能文档互补。
+1. **核心**：与 `go-gin` 技能相同；gin.Default()、路由、c.JSON、Bind、中间件。
+2. **参考**：https://gin-gonic.com/ ；与 `go-gin` 技能文档互补。
 
 ## Best Practices
 

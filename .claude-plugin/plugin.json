@@ -10,7 +10,7 @@
   "repository": "https://github.com/full-stack-skills/go-skills",
   "source": "./",
   "skills": [
-    "./skills/gin-gonic",
-    "./skills/gin"
+    "./skills/go-gin-gonic",
+    "./skills/go-gin"
   ]
 }

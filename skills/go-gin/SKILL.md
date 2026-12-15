@@ -1,5 +1,5 @@
 ---
-name: gin
+name: go-gin
 description: Provides comprehensive guidance for Gin Go framework including routing, middleware, request handling, JSON binding, and API development. Use when the user asks about Gin, needs to create Gin applications, implement REST APIs, or build Go web services.
 license: Apache-2.0
 ---

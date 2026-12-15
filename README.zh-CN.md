@@ -42,8 +42,8 @@ npx skills add full-stack-skills/go-skills --skill <skill-name>
 
 | 技能 | 描述 |
 |------|------|
-| `gin-gonic` | Provides comprehensive guidance for Gin-Gonic framework including routing, middleware, validation, and best practices... |
-| `gin` | Provides comprehensive guidance for Gin Go framework including routing, middleware, request handling, JSON binding, a... |
+| `go-gin-gonic` | Provides comprehensive guidance for Gin-Gonic framework including routing, middleware, validation, and best practices... |
+| `go-gin` | Provides comprehensive guidance for Gin Go framework including routing, middleware, request handling, JSON binding, a... |
 
 ## 🤖 支持的智能体
 
